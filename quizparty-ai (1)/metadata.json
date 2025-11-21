@@ -1,0 +1,5 @@
+{
+  "name": "QuizParty AI",
+  "description": "Een interactief quizspel vergelijkbaar met Kahoot, waarbij je vrienden kunnen joinen via een code. Maak handmatig quizzen of laat AI ze genereren.",
+  "requestFramePermissions": []
+}
